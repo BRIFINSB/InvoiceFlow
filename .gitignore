@@ -1,0 +1,45 @@
+# Java build files
+backend/target/
+*.class
+*.jar
+
+# Frontend dependencies and build
+node_modules/
+frontend/dist/
+
+# Local development tools
+tools/
+.vscode/
+.idea/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+application-local.properties
+application-local.yml
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Database backups
+*.dump
+*.backup
+
+# Backup files
+*.bak
+*.bak.*
+*.old
+*.original
+*.zip
+
+frontend/src-backup-*/
